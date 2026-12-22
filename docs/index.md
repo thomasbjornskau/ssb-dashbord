@@ -6,7 +6,7 @@ hide:
 
 # Dashbord i SSB
 
-Fem veiledere om dashbord i Statistisk sentralbyrå: når et dashbord er riktig løsning, hva som gjør det godt, hvordan vi jobber med det, og hvordan det lages og bygges i praksis. Hver veileder svarer på sitt eget spørsmål og kan leses alene.
+Seks veiledere om dashbord i Statistisk sentralbyrå: når et dashbord er riktig løsning, hva som gjør det godt, hvordan vi jobber med det, og hvordan det lages og bygges i praksis, også på Dapla. Hver veileder svarer på sitt eget spørsmål og kan leses alene.
 
 !!! warning "Utkast"
     Veilederne er utkast og er ikke vedtatt som retningslinjer i SSB.
@@ -19,6 +19,7 @@ Fem veiledere om dashbord i Statistisk sentralbyrå: når et dashbord er riktig 
 | [C Hvordan bør vi jobbe?](c-hvordan-jobbe.md) | Roller, arbeidsform, verktøy og forvaltning | Ledere og alle som deltar i et dashbordprosjekt |
 | [D Hvordan lager vi et dashbord?](d-hvordan-lage.md) | Fem trinn fra behov til lansering | Den som skal lage dashbordet |
 | [E Hvordan bygger vi prototypen?](e-bygge-prototypen.md) | Fem steg i selve byggingen, med og uten KI | Den som skal bygge prototypen |
+| [F Slik bygger vi dashbord på Dapla](f-dapla.md) | Interne dashbord med Marimo i Dapla Lab | Statistikere som bygger i kode på Dapla |
 
 ## Hvor bør du begynne?
 
