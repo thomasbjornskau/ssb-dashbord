@@ -43,3 +43,9 @@ Alle konseptfigurene i serien. De er SVG i 16:9 og kan settes rett inn i PowerPo
 | [E3](e-bygge-prototypen.md#figur-e3) | To dashbord, bygd lag for lag | [SVG](figurer/E3.svg) |
 | [E4](e-bygge-prototypen.md#figur-e4) | Kommunikasjonsdashbordet: lønn i yrket ditt | [SVG](figurer/E4.svg) |
 | [E5](e-bygge-prototypen.md#figur-e5) | Det utforskende dashbordet: lønnsforskjeller | [SVG](figurer/E5.svg) |
+| [F1](f-dapla.md#figur-f1) | Reaktive celler | [SVG](figurer/F1.svg) |
+| [F2](f-dapla.md#figur-f2) | Tjenesten og omgivelsene | [SVG](figurer/F2.svg) |
+| [F3](f-dapla.md#figur-f3) | Byggeprosessen i Marimo | [SVG](figurer/F3.svg) |
+| [F4](f-dapla.md#figur-f4) | Arbeidsløkken med KI | [SVG](figurer/F4.svg) |
+| [F5](f-dapla.md#figur-f5) | Hvem ser hva | [SVG](figurer/F5.svg) |
+| [F6](f-dapla.md#figur-f6) | To livsløp | [SVG](figurer/F6.svg) |

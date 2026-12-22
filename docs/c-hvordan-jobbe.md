@@ -221,6 +221,7 @@ Oversikten gjelder per november 2026. Den kontrolleres hvert halvår, og statuse
 | Verktøy                            | Familie                     | Typisk bruk i SSB                      | Status    |
 |------------------------------------|-----------------------------|----------------------------------------|-----------|
 | Python med Dash eller Plotly       | Kode på dataplattformen     | Utforskende dashbord på Dapla          | Avklares  |
+| Marimo-dashboard i Dapla Lab       | Kode på dataplattformen     | Interne dashbord, se veileder F        | Nytt      |
 | R med Shiny                        | Kode på dataplattformen     | Utforskende dashbord på Dapla          | Avklares  |
 | Power BI                           | BI-plattform                | Rapportdashbord for ledelse og styring | I bruk    |
 | Tableau                            | BI-plattform og publisering | Kommunikasjonsdashbord på ssb.no       | Avklares  |

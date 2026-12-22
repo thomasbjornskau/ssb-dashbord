@@ -226,7 +226,7 @@ Målet med steget er at prototypen kan brukes der brukerne er, med riktige tall 
 
 - Er det fylt ut et dashbordkort (veileder C, kapittel 5)?
 
-*Internt.* Dashbordet kjører på Dapla og hentes fra et repo med versjonskontroll. Det viser bare publiserte tall og trenger derfor ingen ekstra tilgangsstyring. Veileder F beskriver hvordan det gjøres på Dapla.
+*Internt.* Dashbordet kjører på Dapla og hentes fra et repo med versjonskontroll. Det viser bare publiserte tall og trenger derfor ingen ekstra tilgangsstyring. [Veileder F](f-dapla.md) beskriver hvordan det gjøres på Dapla.
 
 *Eksternt.* Prototypen publiseres på GitHub Pages, tydelig merket som prototype, slik at fagmiljøet kan kontrollere den med en lenke. Skal den bli en del av ssb.no, må den bygges inn i publiseringsløsningen, følge designprofilen og oppdateres samtidig med statistikken. Det krever kommunikasjonsavdelingen og en ny beslutning fra eieren.
 
